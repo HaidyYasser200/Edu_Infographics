@@ -1,0 +1,1 @@
+ALTER TABLE `emotionData` ADD `studentName` text;
